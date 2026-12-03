@@ -1,0 +1,17 @@
+﻿  motion.cpp
+C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,9): error C2665: 'outtextxy': no overloaded function could convert all the argument types
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include\easyx.h(226,6):
+      could be 'void outtextxy(int,int,TCHAR)'
+          C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,9):
+          'void outtextxy(int,int,TCHAR)': cannot convert argument 3 from 'char [20]' to 'TCHAR'
+              C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,27):
+              There is no context in which this conversion is possible
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Auxiliary\VS\include\easyx.h(225,6):
+      or       'void outtextxy(int,int,LPCTSTR)'
+          C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,9):
+          'void outtextxy(int,int,LPCTSTR)': cannot convert argument 3 from 'char [20]' to 'LPCTSTR'
+              C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,27):
+              Types pointed to are unrelated; conversion requires reinterpret_cast, C-style cast or parenthesized function-style cast
+      C:\Users\Faraz\source\repos\class two sept18\motion.cpp(56,9):
+      while trying to match the argument list '(int, int, char [20])'
+  
